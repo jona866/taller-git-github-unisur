@@ -42,7 +42,112 @@ Cada etapa tiene su propia carpeta con instrucciones. Trabaja en orden, no te sa
 | [Etapa 7 — Ramas y Pull Requests](etapas/etapa-7-ramas-y-pull-requests.md) | Entender cómo se trabaja en equipo (lectura) | 10 min |
 | [Etapa 8 — Bonus: GitHub Copilot](etapas/etapa-8-bonus-github-copilot/GUIA-BUENAS-PRACTICAS.md) | Para practicar en casa | — |
 
-**Recursos adicionales:** [`recursos/DOCUMENTACION-UTIL.md`](recursos/DOCUMENTACION-UTIL.md) — documentación oficial recomendada para seguir aprendiendo por tu cuenta. [`recursos/GIT-CHEATSHEET.md`](recursos/GIT-CHEATSHEET.md) — referencia rápida de comandos.
+---
+
+## 📚 Recursos adicionales
+
+### Documentación útil
+
+Una lista corta para seguir aprendiendo por tu cuenta después del taller.
+
+**Git y GitHub**
+- **[Pro Git (libro gratuito, en español)](https://git-scm.com/book/es/v2)** — la referencia más completa si quieres entender Git a fondo, no solo los comandos básicos.
+- **[GitHub Docs](https://docs.github.com/es)** — documentación oficial de GitHub, incluye guías paso a paso de fork, Pull Requests y Pages.
+- **[GitHub Skills](https://skills.github.com/)** — cursos cortos e interactivos, directamente dentro de GitHub, para seguir practicando con ejercicios guiados.
+
+**GitHub Pages y sitios web**
+- **[GitHub Pages Docs](https://docs.github.com/pages)** — documentación oficial para publicar y personalizar tu sitio.
+- **[Jekyll](https://jekyllrb.com/)** — si más adelante quieres pasar de HTML/CSS plano a un generador de sitios.
+
+**GitHub Copilot**
+- **[GitHub Copilot Docs](https://docs.github.com/copilot)** — documentación oficial, incluye buenas prácticas de uso.
+
+**Para tus proyectos**
+- **[Choose a License](https://choosealicense.com/)** — te ayuda a elegir una licencia de código abierto adecuada para proyectos públicos.
+- **[Shields.io](https://shields.io/)** — genera los "badges" que ves en muchos README profesionales.
+
+> 💡 No necesitas leer todo esto de una vez. Guárdalo y regresa cuando tengas una duda específica.
+
+---
+
+### ⚡ Git Cheatsheet — Referencia rápida de comandos
+
+**Configuración inicial (una sola vez por computadora)**
+```bash
+git config --global user.name "Tu Nombre"
+git config --global user.email "tu@correo.com"
+```
+
+**Iniciar o clonar un repositorio**
+| Acción | Comando |
+|---|---|
+| Iniciar Git en una carpeta existente | `git init` |
+| Clonar un repositorio desde GitHub | `git clone <url>` |
+
+**Flujo básico: guardar y publicar cambios**
+```bash
+git status                         # ver qué archivos cambiaron
+git add .                          # marcar todos los cambios para guardar
+git commit -m "descripción clara"  # guardar los cambios con un mensaje
+git push                           # subir commits a GitHub
+git pull                           # traer los últimos cambios desde GitHub
+```
+
+> **Regla de oro del mensaje de commit:** responde a "¿qué hice?" en una línea corta y específica.
+> - ❌ `"cambios"` · `"fix"` · `"asdf"`
+> - ✅ `"Agrego sección de contacto"` · `"Corrijo error en validación del formulario"`
+
+**Conectar una carpeta local a GitHub por primera vez**
+```bash
+git init
+git add .
+git commit -m "Primer commit"
+git branch -M main
+git remote add origin <url-de-tu-repo>
+git push -u origin main
+```
+
+**Ver el estado y el historial**
+```bash
+git status            # archivos modificados, en staging, o sin rastrear
+git log --oneline     # historial resumido (una línea por commit)
+git diff              # ver exactamente qué cambió antes de hacer add
+```
+
+**Ramas (branches)**
+```bash
+git branch                         # ver en qué rama estás
+git checkout -b nombre-rama        # crear una rama nueva y cambiarte a ella
+git checkout nombre-rama           # cambiarte a una rama existente
+git push -u origin nombre-rama     # subir una rama nueva a GitHub
+git merge nombre-rama              # integrar una rama a la rama actual
+```
+
+**Deshacer errores comunes**
+| Situación | Comando |
+|---|---|
+| Quitar archivos del staging (sin perder cambios) | `git restore --staged .` |
+| Descartar cambios de un archivo ⚠️ irreversible | `git restore archivo.txt` |
+| Corregir el mensaje del último commit (antes de push) | `git commit --amend -m "mensaje correcto"` |
+
+> ⚠️ Evita `git reset --hard` y `git push --force` hasta que entiendas bien qué hacen — pueden eliminar trabajo de forma permanente.
+
+**Ciclo completo resumido**
+```
+[editas archivos] → git add . → git commit -m "qué hice" → git push → [cambios en GitHub]
+```
+
+**`.gitignore` — qué nunca debe subirse**
+```
+.env                  # variables de entorno y credenciales
+node_modules/         # dependencias generadas automáticamente
+__pycache__/
+.DS_Store             # archivos del sistema operativo
+```
+
+> Agregar un archivo al `.gitignore` **previene** que suba — no borra lo que ya se subió antes. Si subiste una credencial por error, cámbiala de inmediato.
+
+> 📄 Versión completa: [`recursos/DOCUMENTACION-UTIL.md`](recursos/DOCUMENTACION-UTIL.md) · [`recursos/GIT-CHEATSHEET.md`](recursos/GIT-CHEATSHEET.md)
 
 ---
 
