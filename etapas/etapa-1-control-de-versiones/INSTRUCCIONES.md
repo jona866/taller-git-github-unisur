@@ -32,11 +32,11 @@ Esto no es un problema de organización personal — es un problema que **toda l
 
 Es un sistema que guarda el historial completo de cambios de un proyecto: quién cambió qué, cuándo, y por qué. En vez de tener 10 copias del mismo archivo con nombres distintos, tienes **una sola carpeta** con todo su historial guardado por dentro.
 
-Ventajas que vas a usar directamente hoy y en tus proyectos de feria:
+Ventajas que vas a usar directamente hoy y en cualquier proyecto real:
 
 - **Puedes regresar en el tiempo**: si algo se rompe, regresas a una versión anterior que sí funcionaba.
 - **Trabajo en equipo sin pisarse**: varias personas pueden trabajar en el mismo proyecto sin sobrescribirse el trabajo entre sí.
-- **Evidencia de tu trabajo**: cada cambio queda registrado con fecha y autor — útil para que un jurado o un profesor vea tu proceso, no solo el resultado final.
+- **Evidencia de tu trabajo**: cada cambio queda registrado con fecha y autor — útil para que cualquier colaborador, instructor o entrevistador vea tu proceso, no solo el resultado final.
 
 ---
 

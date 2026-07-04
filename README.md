@@ -1,7 +1,7 @@
 # 🚀 Del código al proyecto real: Git, GitHub y buenas prácticas para desarrolladores
 
 **Día del Ingeniero — UniSur Campus Santa Lucía**
-Taller práctico para que dejes tu primer proyecto publicado en GitHub, con un portafolio funcional que puedas mostrar en tus ferias, entrevistas y proyectos escolares.
+Taller práctico para que dejes tu primer proyecto publicado en GitHub, con un portafolio funcional que puedas mostrar en entrevistas, presentaciones y colaboraciones.
 
 ---
 
@@ -42,7 +42,7 @@ Cada etapa tiene su propia carpeta con instrucciones. Trabaja en orden, no te sa
 | [Etapa 7 — Ramas y Pull Requests](etapas/etapa-7-ramas-y-pull-requests.md) | Entender cómo se trabaja en equipo (lectura) | 10 min |
 | [Etapa 8 — Bonus: GitHub Copilot](etapas/etapa-8-bonus-github-copilot/GUIA-BUENAS-PRACTICAS.md) | Para practicar en casa | — |
 
-**Recursos adicionales:** [`recursos/DOCUMENTACION-UTIL.md`](recursos/DOCUMENTACION-UTIL.md) — documentación oficial recomendada para seguir aprendiendo por tu cuenta.
+**Recursos adicionales:** [`recursos/DOCUMENTACION-UTIL.md`](recursos/DOCUMENTACION-UTIL.md) — documentación oficial recomendada para seguir aprendiendo por tu cuenta. [`recursos/GIT-CHEATSHEET.md`](recursos/GIT-CHEATSHEET.md) — referencia rápida de comandos.
 
 ---
 
@@ -60,7 +60,7 @@ Cada etapa tiene su propia carpeta con instrucciones. Trabaja en orden, no te sa
 Al final de esta sesión vas a tener:
 
 - Un perfil de GitHub con presentación propia (tu "portada" profesional)
-- Un portafolio web publicado, con tu propia URL, que puedes compartir en entrevistas o mostrar en la feria de proyectos
+- Un portafolio web publicado, con tu propia URL, que puedes compartir en entrevistas, presentaciones o con cualquier colaborador
 - La base para empezar a subir tus proyectos de equipo a GitHub — la misma herramienta que se usa en la industria para trabajo colaborativo
 
 ¡Empecemos! 👉 [Etapa 0 — Preparación](etapas/etapa-0-preparacion/INSTRUCCIONES.md)

@@ -66,6 +66,6 @@ Entra a la URL que te dio GitHub. Si ves un error 404, espera un par de minutos 
 - [ ] Activaste GitHub Pages en Settings → Pages
 - [ ] Tienes una URL pública funcionando con tu sitio
 
-**Guarda esta URL** — es la que vas a poder compartir en tu perfil de GitHub, en tu CV, o en tu próxima feria de proyectos.
+**Guarda esta URL** — es la que vas a poder compartir en tu perfil de GitHub, en tu CV, o en cualquier entrevista o presentación.
 
 Continúa a 👉 [Etapa 7 — Ramas y Pull Requests](../etapa-7-ramas-y-pull-requests.md)

@@ -1,6 +1,6 @@
 # Etapa 7 — Ramas y Pull Requests (lectura)
 
-**Objetivo de la etapa:** entender cómo se trabaja en equipo con Git, para cuando trabajes en tus proyectos de feria con tu equipo de 2 a 5 personas.
+**Objetivo de la etapa:** entender cómo se trabaja en equipo con Git, para cuando colabores con otras personas en cualquier proyecto.
 
 **Tiempo estimado:** 10 minutos — solo lectura, no vas a ejecutar comandos en esta etapa
 

@@ -6,9 +6,9 @@
 
 ---
 
-## Por qué esto importa para tu feria de proyectos
+## Por qué esto importa en cualquier proyecto
 
-Un jurado revisa decenas de proyectos. Un repositorio con un buen README se entiende en 30 segundos; uno sin README obliga a adivinar qué hace el proyecto y cómo correrlo. Esto también aplica en el trabajo real: es lo primero que ve cualquier persona que entra a tu repositorio.
+Cualquier persona que encuentre tu repositorio — un colaborador, un entrevistador, tú mismo en seis meses — necesita entender en 30 segundos qué hace el proyecto y cómo correrlo. Un repositorio sin README obliga a adivinar; uno con un buen README genera confianza de inmediato.
 
 ---
 
@@ -74,9 +74,9 @@ venv/
 
 ---
 
-## 🎯 Reto extra (6to cuatrimestre)
+## 🎯 Reto extra
 
-Ya trabajas con bases de datos e instalación de servidores. Piensa en tu proyecto actual o el de tu última feria:
+Si tu proyecto actual maneja bases de datos o servidores, piensa en esto:
 
 - ¿Qué archivo de tu proyecto contiene una cadena de conexión a base de datos o una contraseña?
 - Agrégalo a tu `.gitignore` **ahora**, en este ejercicio, antes de que se vuelva un hábito subirlo.
@@ -87,6 +87,6 @@ Ya trabajas con bases de datos e instalación de servidores. Piensa en tu proyec
 
 - [ ] Entiendes las 4 preguntas que debe responder un buen README
 - [ ] Creaste un archivo `.gitignore` con al menos una regla
-- [ ] (6to cuatrimestre) Identificaste qué credencial de tu propio proyecto nunca debe subirse
+- [ ] (Reto extra) Identificaste qué credencial de tu propio proyecto nunca debe subirse
 
 Continúa a 👉 [Etapa 5 — Portafolio](../etapa-5-portafolio/INSTRUCCIONES.md)

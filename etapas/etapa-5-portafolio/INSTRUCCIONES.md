@@ -11,7 +11,7 @@
 Un sitio de una sola página con:
 
 - Tu nombre y una breve presentación
-- Una sección de proyectos (los que ya tienes o los de tu próxima feria)
+- Una sección de proyectos (los que ya tienes o en los que estás trabajando)
 - Tus habilidades técnicas
 - Un formulario o enlace de contacto
 
@@ -50,13 +50,18 @@ Abre `style.css`. Al inicio del archivo hay variables de color:
 
 ```css
 :root {
-  --color-principal: #2563eb;
-  --color-fondo: #0f172a;
-  --color-texto: #f1f5f9;
+  --color-fondo: #10151c;
+  --color-superficie: #171d27;
+  --color-texto: #e8ecf1;
+  --color-texto-suave: #9aa5b1;
+  --color-principal: #3ecf8e;
+  --color-borde: #2a3341;
+  --fuente-titulos: 'Segoe UI', system-ui, sans-serif;
+  --fuente-texto: 'Segoe UI', system-ui, sans-serif;
 }
 ```
 
-Cambia los valores hexadecimales para ajustar la paleta a tu gusto. No necesitas saber CSS a fondo para esto — solo prueba distintos colores y revisa el resultado.
+Cambia los valores hexadecimales (los que empiezan con `#`) para ajustar la paleta a tu gusto. Las líneas de `--fuente-*` puedes dejarlas igual. No necesitas saber CSS a fondo para esto — solo prueba distintos colores y revisa el resultado.
 
 ---
 

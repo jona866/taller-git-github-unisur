@@ -2,6 +2,8 @@
 
 Una lista corta, no exhaustiva, para seguir aprendiendo por tu cuenta después del taller.
 
+> 📌 Si necesitas una referencia rápida de comandos durante la sesión, consulta el **[Git Cheatsheet](GIT-CHEATSHEET.md)**.
+
 ## Git y GitHub
 
 - **[Pro Git (libro gratuito, en español)](https://git-scm.com/book/es/v2)** — la referencia más completa si quieres entender Git a fondo, no solo los comandos básicos.
@@ -17,9 +19,9 @@ Una lista corta, no exhaustiva, para seguir aprendiendo por tu cuenta después d
 
 - **[GitHub Copilot Docs](https://docs.github.com/copilot)** — documentación oficial, incluye buenas prácticas de uso.
 
-## Para tus proyectos de feria
+## Para tus proyectos
 
-- **[Choose a License](https://choosealicense.com/)** — si tu proyecto es público, esta herramienta te ayuda a elegir una licencia de código abierto adecuada (útil para verse profesional en la feria).
+- **[Choose a License](https://choosealicense.com/)** — si tu proyecto es público, esta herramienta te ayuda a elegir una licencia de código abierto adecuada (útil para verse profesional en cualquier proyecto público).
 - **[Shields.io](https://shields.io/)** — genera los "badges" (insignias) que ves en muchos README profesionales, como indicadores de estado o tecnología usada.
 
 ---

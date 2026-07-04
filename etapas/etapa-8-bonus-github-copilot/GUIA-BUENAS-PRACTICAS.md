@@ -16,7 +16,7 @@ Es un asistente de IA integrado en VSCode que sugiere código mientras escribes,
 
 ## La regla más importante: entiende antes de aceptar
 
-Copilot puede generar código correcto que tú no entiendes. Eso es un riesgo, no una ventaja — si no puedes explicar qué hace tu propio proyecto en una presentación de feria o en un examen, el código sugerido no te sirvió de nada.
+Copilot puede generar código correcto que tú no entiendes. Eso es un riesgo, no una ventaja — si no puedes explicar qué hace tu propio proyecto cuando alguien te lo pregunta, el código sugerido no te sirvió de nada.
 
 **Antes de aceptar una sugerencia, pregúntate:**
 - ¿Podría explicar esta línea si alguien me pregunta qué hace?
@@ -70,9 +70,9 @@ Esto evita que Copilot reescriba código que ya funciona y que no pediste tocar.
 
 ---
 
-## Un buen hábito para tus proyectos de feria
+## Un buen hábito para tus proyectos
 
-Usa Copilot para acelerar tareas repetitivas (boilerplate, estructura inicial, documentación) y resuelve tú mismo la lógica central de tu proyecto — esa es la parte que vas a tener que explicar y defender frente al jurado.
+Usa Copilot para acelerar tareas repetitivas (código de estructura inicial, documentación) y resuelve tú mismo la lógica central de tu proyecto — esa es la parte que vas a tener que explicar y defender en cualquier revisión o entrevista técnica.
 
 ---
 

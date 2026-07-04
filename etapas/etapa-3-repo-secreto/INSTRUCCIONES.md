@@ -4,13 +4,13 @@
 
 **Tiempo estimado:** 15 minutos
 
-> 🌐 **Esta etapa necesita internet** al final, para el push. Es la segunda de las 3 ventanas de conexión.
+> 🌐 **Esta etapa necesita internet** en dos momentos: al inicio para crear el repositorio y clonarlo, y al final para el push. Es la segunda de las 3 ventanas de conexión.
 
 ---
 
 ## ¿Qué es el "repo secreto"?
 
-GitHub tiene una función especial: si creas un repositorio con **exactamente el mismo nombre que tu usuario**, su README aparece automáticamente como una sección de presentación en la parte superior de tu perfil. Es el primer lugar donde alguien (un reclutador, un jurado de feria, un compañero) te ve al entrar a tu GitHub.
+GitHub tiene una función especial: si creas un repositorio con **exactamente el mismo nombre que tu usuario**, su README aparece automáticamente como una sección de presentación en la parte superior de tu perfil. Es el primer lugar donde alguien (un reclutador, un colaborador, un compañero) te ve al entrar a tu GitHub.
 
 Ejemplo: si tu usuario es `ana-dev`, el repositorio se debe llamar exactamente `ana-dev`.
 
@@ -45,7 +45,7 @@ Abre el archivo `README.md` en VSCode y edítalo. Estructura sugerida:
 
 Estudiante de Ingeniería en Sistemas — UniSur Campus Santa Lucía
 
-- 🔭 Actualmente trabajando en: [proyecto o materia del cuatrimestre]
+- 🔭 Actualmente trabajando en: [proyecto en el que estás trabajando ahora]
 - 🌱 Aprendiendo: [tecnología que estás estudiando]
 - 💬 Pregúntame sobre: [algo en lo que te sientes cómodo]
 - 📫 Contacto: [correo o LinkedIn, opcional]
